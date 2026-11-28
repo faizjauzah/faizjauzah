@@ -89,7 +89,8 @@ My personal site, built with React, TypeScript and Vite, and deployed through Gi
 - 💼 **LinkedIn:** https://linkedin.com/in/faizjauzah
 - 🌐 **Portfolio:** https://faizjauzah.github.io/portfolio/
 
-
+<div align="center">
+  
 ```text
 
                                                                                                     
@@ -149,3 +150,5 @@ My personal site, built with React, TypeScript and Vite, and deployed through Gi
  %@@@@=:-%@@@%%@@@@@@@@@@@@@@@@@@@@@#*+#@@@@@@@@--*@@@@@@@+#@@@@@@@@@@@@@@@@@@**@@@@@#=::*@@#=#%@%*:
 
 ```
+
+</div>
